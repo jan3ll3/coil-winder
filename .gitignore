@@ -1,5 +1,6 @@
 # Prerequisites
 *.d
+.pio/
 
 # Object files
 *.o
@@ -50,3 +51,9 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Magnetic Sandbox web app
+magnetic-sandbox/node_modules/
+magnetic-sandbox/dist/
+magnetic-sandbox/vite.*.log
+magnetic-sandbox/.venv/

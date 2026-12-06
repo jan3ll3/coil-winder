@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep the original CAD export bytes for checksum verification.
+cad/step/*.step binary
+cad/stl/*.stl binary

@@ -1,0 +1,245 @@
+{
+  "stl_units_note": "STL has no native units; millimetres are assumed.",
+  "parts": [
+    {
+      "file": "pool-fitting-2x.stl",
+      "sha256": "492ff9be4741ac5d21bbdb5be8bcbd5f5b0316237a381978abde5be59e90d40f",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 990,
+      "unique_vertices": 495,
+      "dimensions_mm": [
+        25.49,
+        7.18,
+        25.49
+      ],
+      "bounds_min_mm": [
+        -69.94,
+        -261.721,
+        6.256
+      ],
+      "bounds_max_mm": [
+        -44.452,
+        -254.546,
+        31.744
+      ],
+      "surface_area_mm2": 1262.59,
+      "signed_volume_mm3": 1445.88,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Pool fitting (print 2)"
+    },
+    {
+      "file": "spool-holder-part-1.stl",
+      "sha256": "9d97d25edc76d8a50060104a5a61c58778ab3e5ab7df5671d006cf47aa5b429a",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 1024,
+      "unique_vertices": 508,
+      "dimensions_mm": [
+        52.06,
+        67.43,
+        49.99
+      ],
+      "bounds_min_mm": [
+        -83.226,
+        -269.721,
+        -20.0
+      ],
+      "bounds_max_mm": [
+        -31.166,
+        -202.29,
+        29.985
+      ],
+      "surface_area_mm2": 10086.41,
+      "signed_volume_mm3": 20580.92,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Spool holder \u2014 part 1"
+    },
+    {
+      "file": "spool-holder-part-2.stl",
+      "sha256": "cc221907aa9f306077628ab11e9cc252d762373ede813dd18a97ea3bb97cbcf1",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 1084,
+      "unique_vertices": 538,
+      "dimensions_mm": [
+        58.06,
+        47.0,
+        50.0
+      ],
+      "bounds_min_mm": [
+        -86.226,
+        -233.29,
+        -20.0
+      ],
+      "bounds_max_mm": [
+        -28.166,
+        -186.29,
+        30.0
+      ],
+      "surface_area_mm2": 7334.18,
+      "signed_volume_mm3": 15215.68,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Spool holder \u2014 part 2"
+    },
+    {
+      "file": "spacer.stl",
+      "sha256": "171292e8dc82980430ddfaa22e49b2a81acc83fcbbb732fc42a64fe67e388b24",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 712,
+      "unique_vertices": 356,
+      "dimensions_mm": [
+        6.17,
+        2.0,
+        6.17
+      ],
+      "bounds_min_mm": [
+        21.897,
+        -254.734,
+        47.182
+      ],
+      "bounds_max_mm": [
+        28.069,
+        -252.734,
+        53.354
+      ],
+      "surface_area_mm2": 98.61,
+      "signed_volume_mm3": 34.71,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Spacer"
+    },
+    {
+      "file": "tensioner-arm.stl",
+      "sha256": "7ddfbc3e8cf12dfe00ede47322eebf6cf8bb770a4ccd5385d86ec70cbaaa5c3b",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 2846,
+      "unique_vertices": 1419,
+      "dimensions_mm": [
+        70.41,
+        6.0,
+        35.79
+      ],
+      "bounds_min_mm": [
+        26.912,
+        -252.534,
+        -14.373
+      ],
+      "bounds_max_mm": [
+        97.326,
+        -246.534,
+        21.413
+      ],
+      "surface_area_mm2": 2535.26,
+      "signed_volume_mm3": 3306.91,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Tensioner arm"
+    },
+    {
+      "file": "tensioner-base.stl",
+      "sha256": "1b80659aa40ebdbe02836deaf1d5d5acf53ec1b8a040dbbb27543464402e9b19",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 3802,
+      "unique_vertices": 1889,
+      "dimensions_mm": [
+        67.06,
+        34.34,
+        39.44
+      ],
+      "bounds_min_mm": [
+        -1.202,
+        -254.734,
+        -20.0
+      ],
+      "bounds_max_mm": [
+        65.859,
+        -220.392,
+        19.438
+      ],
+      "surface_area_mm2": 7965.35,
+      "signed_volume_mm3": 15322.06,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Tensioner base"
+    },
+    {
+      "file": "sweep-bearing-holders.stl",
+      "sha256": "2ec4045a9901038453f1c9517020c61671307cb36b62b2eb044d0c474b781ede",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 5234,
+      "unique_vertices": 2607,
+      "dimensions_mm": [
+        37.67,
+        30.0,
+        38.29
+      ],
+      "bounds_min_mm": [
+        98.249,
+        -240.29,
+        8.5
+      ],
+      "bounds_max_mm": [
+        135.92,
+        -210.291,
+        46.786
+      ],
+      "surface_area_mm2": 6258.48,
+      "signed_volume_mm3": 13388.52,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Sweep bearing holders"
+    },
+    {
+      "file": "stepper-holder.stl",
+      "sha256": "85f6d56212cf9a5adbd2a619b715b5bbd59a3813cd87e0b6cd0de162fe3a306d",
+      "format": "binary STL",
+      "units_assumed": "mm",
+      "triangles": 8230,
+      "unique_vertices": 4097,
+      "dimensions_mm": [
+        74.0,
+        55.0,
+        89.84
+      ],
+      "bounds_min_mm": [
+        151.0,
+        -202.5,
+        -20.0
+      ],
+      "bounds_max_mm": [
+        225.0,
+        -147.5,
+        69.844
+      ],
+      "surface_area_mm2": 26744.26,
+      "signed_volume_mm3": 94515.9,
+      "connected_shells": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "watertight_edge_test": true,
+      "title": "Stepper holder"
+    }
+  ]
+}
