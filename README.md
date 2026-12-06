@@ -4,6 +4,10 @@ A standalone, two-axis coil winder built around an Arduino Mega 2560 and RAMPS 1
 
 [Parts list](docs/bom/project_bom_corrected_costs.xlsx) · [Assembly and print files](cad/README.md) · [Wiring](#wiring) · [Build and upload](#build-and-upload) · [First run](#first-run) · [Winding a coil](#winding-a-coil)
 
+[![Isometric CAD render of the coil winder showing the spool supports, wire tensioner, traverse, and spindle mount](cad/previews/coil-winder-assembly.png)](cad/previews/coil-winder-assembly.png)
+
+*Mechanical layout rendered from the [STEP assembly](cad/step/coil-winder-assembly.step).*
+
 ## What’s included
 
 | Item | Where to find it |
@@ -13,12 +17,15 @@ A standalone, two-axis coil winder built around an Arduino Mega 2560 and RAMPS 1
 | Eight printable STL designs, with quantities, dimensions, and mesh checks | [CAD and print guide](cad/README.md) |
 | Firmware for the Mega 2560, RAMPS 1.4, and RepRapDiscount-compatible full-graphic LCD | [Firmware source](src/) · [PlatformIO configuration](platformio.ini) |
 
-<details>
-<summary>Preview the eight printed parts</summary>
+### Printed parts
 
-![Eight labeled coil-winder parts with dimensions and mesh-check results](cad/previews/printed-parts-overview.png)
+| Spool holder, part 1 | Spool holder, part 2 | Stepper holder | Bearing holders |
+| --- | --- | --- | --- |
+| [![Spool holder, part 1](cad/previews/spool-holder-part-1.png)](cad/stl/spool-holder-part-1.stl) | [![Spool holder, part 2](cad/previews/spool-holder-part-2.png)](cad/stl/spool-holder-part-2.stl) | [![Stepper holder](cad/previews/stepper-holder.png)](cad/stl/stepper-holder.stl) | [![Sweep bearing holders](cad/previews/sweep-bearing-holders.png)](cad/stl/sweep-bearing-holders.stl) |
+| **Tensioner arm** | **Tensioner base** | **Spacer** | **Pool fitting (print 2)** |
+| [![Tensioner arm](cad/previews/tensioner-arm.png)](cad/stl/tensioner-arm.stl) | [![Tensioner base](cad/previews/tensioner-base.png)](cad/stl/tensioner-base.stl) | [![Spacer](cad/previews/spacer.png)](cad/stl/spacer.stl) | [![Pool fitting](cad/previews/pool-fitting-2x.png)](cad/stl/pool-fitting-2x.stl) |
 
-</details>
+Select a part to open its STL, or see the [full-size parts sheet](cad/previews/printed-parts-overview.png) for dimensions and print quantities.
 
 ## Controls at a glance
 
